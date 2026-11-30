@@ -1,0 +1,28 @@
+# Unity generated files
+Temp/
+Assets/Plugins/Editor/
+Library/
+Obj/
+SysInfo/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# User-specific files
+*.suo
+*.user
+*.userprefs
+*.unityproj
+
+# Backup files
+*.bak
+*.tmp
+
+# Unity Cache Server
+CacheServer/
+
+# Misc
+*.csproj
+*.sln
+*.unity
