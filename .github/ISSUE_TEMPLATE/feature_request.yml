@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a feature
+title: "[Feature]"
+labels: ['enhancement']
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Feature Description
+        
+  - type: textarea
+    attributes:
+      label: Description
+      description: Describe the feature you want.
+  - type: textarea
+    attributes:
+      label: Acceptance Criteria
+      description: How will we know it is done?
